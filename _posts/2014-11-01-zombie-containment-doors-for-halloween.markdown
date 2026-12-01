@@ -9,27 +9,27 @@ I am always interested in experimenting with Halloween decorations and in recent
 For the prior couple of years I experimented with simple animatronics where zombies appeared to have some motion such as attempting to crawl or moving legs sticking out from under a garage door.
 My zombies are primarily homemade where I bought skulls and then used liquid latex, cotton balls, paint and other things to "bring them to life".
 
-![Skulls "under construction"](https://s3.amazonaws.com/dougtoppin-2014-halloween/skulls1.jpg)
+![Skulls "under construction"](/assets/images/2014-halloween/skulls1.jpg)
 
 I would then use PVC pipe to construct some basic body parts such as legs, arms or a torso and then attach the skull to them.
 
-![Simple animatronics frame](https://s3.amazonaws.com/dougtoppin-2014-halloween/animatronics1.jpg)
+![Simple animatronics frame](/assets/images/2014-halloween/animatronics1.jpg)
 
 Once made these are long lasting and weatherproof so you can easily set them outside and not worry about them.
 
-![Zombie coming to get you](https://s3.amazonaws.com/dougtoppin-2014-halloween/zombie1.jpg)
+![Zombie coming to get you](/assets/images/2014-halloween/zombie1.jpg)
 
-![This Zombie is reaching for you](https://s3.amazonaws.com/dougtoppin-2014-halloween/skullhands1.jpg)
+![This Zombie is reaching for you](/assets/images/2014-halloween/skullhands1.jpg)
 
 Wiring together some simple motion sensors and strobe light triggers can also be fun (and a bit cluttered).
 
-![Sensor wiring](https://s3.amazonaws.com/dougtoppin-2014-halloween/sensors1.jpg)
+![Sensor wiring](/assets/images/2014-halloween/sensors1.jpg)
 
 This year we tried making a pumpkin with a moving eye which was just a pumpkin with a Cyclops style eye hole and mouth cut into it.
 An iPhone behind the eye hole allowed it to continuously loop a video of a scary eye.
 Finding a way to hold the iPhone was a little bit of a challenge but we settled on putting the phone in plastic wrap and then using thread to keep it in place.
 
-![Pumpkin and iPhone scary eye](https://s3.amazonaws.com/dougtoppin-2014-halloween/pumpkin-eye.jpg)
+![Pumpkin and iPhone scary eye](/assets/images/2014-halloween/pumpkin-eye.jpg)
 
 ### Description of the Zombie Containment Doors
 This year I decided to make Zombie containment doors, something that looks like a door or panel with a window to a room.
@@ -91,7 +91,7 @@ Depending on the monitor it may be easier to install it upside down because of t
 Note that this means that your video will have to be upside down unless you have some other means of playing it that way.
 Hi-Rez Designs (where I bought my videos) provides right side up and upside down versions of each of the resolutions making it convenient.
 
-![Door 1 cutting](https://s3.amazonaws.com/dougtoppin-2014-halloween/doorcut1.jpg)
+![Door 1 cutting](/assets/images/2014-halloween/doorcut1.jpg)
 
 It is a good idea to install your cables with some sort of strain relief on them so that you do not have anything pulling on anything else.
 
@@ -99,49 +99,49 @@ Note that there will be cabling for power to several devices, audio to the speak
 
 Trying out the full electronics package on door2.
 
-![Door 2 electronics testing](https://s3.amazonaws.com/dougtoppin-2014-halloween/door2iandt.jpg)
+![Door 2 electronics testing](/assets/images/2014-halloween/door2iandt.jpg)
 
 Once you get the devices placed where you want them then run the cables in a way to makes them easy to follow and not be in the way.
 
 The following is how one of my doors looked from the back when almost complete.
 
-![Door 1 cable run](https://s3.amazonaws.com/dougtoppin-2014-halloween/cablerun2.jpg)
+![Door 1 cable run](/assets/images/2014-halloween/cablerun2.jpg)
 
 The doors should be painted in advance using paint that adds to the realism and it may be best to have them not look pristine.
 
 This speaker was a cheap radio that I had laying around for years and worked very well.
 
-![Speaker](https://s3.amazonaws.com/dougtoppin-2014-halloween/speaker.jpg)
+![Speaker](/assets/images/2014-halloween/speaker.jpg)
 
 The media players are small solid state devices that have slot for media files storage, some buttons for control and outputs for video and control circuits (which I did not use this year).
 
-![Media player](https://s3.amazonaws.com/dougtoppin-2014-halloween/mediaplayer.jpg)
+![Media player](/assets/images/2014-halloween/mediaplayer.jpg)
 
 The monitors need to be mounted in a way that makes them easy to remove so sliding them up and out worked well for me.
 
-![Door 1 back](https://s3.amazonaws.com/dougtoppin-2014-halloween/door1done.jpg)
+![Door 1 back](/assets/images/2014-halloween/door1done.jpg)
 
 With my first door I probably made it too secure so on the second I tried a minimalist monitor frame.
 
-![Door backs](https://s3.amazonaws.com/dougtoppin-2014-halloween/doorbacks1.jpg)
+![Door backs](/assets/images/2014-halloween/doorbacks1.jpg)
 
 The video worked very well on the first door.
 
-![Door 1 testing](https://s3.amazonaws.com/dougtoppin-2014-halloween/door1test.jpg)
+![Door 1 testing](/assets/images/2014-halloween/door1test.jpg)
 
 For the second door I made the opening too large.
 The video itself ending up being less than the monitor size because it was not the same aspect ratio but still turned out ok.
 I should have measured the size of the actual video on the monitor and not the monitor itself.
 
-![Door 2 testing](https://s3.amazonaws.com/dougtoppin-2014-halloween/door2test.jpg)
+![Door 2 testing](/assets/images/2014-halloween/door2test.jpg)
 
 This is how the doors looked from the front when finished.
 
-![Doors front](https://s3.amazonaws.com/dougtoppin-2014-halloween/doorsfront.jpg)
+![Doors front](/assets/images/2014-halloween/doorsfront.jpg)
 
 And here is the back view.
 
-![Doors back](https://s3.amazonaws.com/dougtoppin-2014-halloween/doorsback.jpg)
+![Doors back](/assets/images/2014-halloween/doorsback.jpg)
 
 <hr>
 
@@ -149,7 +149,7 @@ And here is the back view.
 The doors turned out ok and a number of people thought that they looked very good.
 Having the doors not be a part of a wall or something similar probably detracted from them in terms of realism.
 
-![Door 1 front](https://s3.amazonaws.com/dougtoppin-2014-halloween/door1front.jpg)
+![Door 1 front](/assets/images/2014-halloween/door1front.jpg)
 
 
 The pumpkin iPhone battery ran down just a bit before we closed the display down but ran well until then.
