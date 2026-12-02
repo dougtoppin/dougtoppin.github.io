@@ -22,21 +22,13 @@ I chose the optional power block to be included and mounted under the desk surfa
 Assembly
 --------
 
-<img src="https://s3.amazonaws.com/dougtoppin-nextdesk/IMG_2497.JPG">
-
 The box is not extremely heavy but one person moving it around is a challenge.
-
-<img src="https://s3.amazonaws.com/dougtoppin-nextdesk/IMG_2499.JPG">
 
 In my case I left the box in my garage and moved the individual pieces into the hallway outside of my office.
 I was glad to see the Made In America label on it.
 Assembly was probably less than 30 minutes and mostly involves attaching the legs to the surface, attaching the feet to the legs and then pushing the crossbar between the legs.
 
-<img src="https://s3.amazonaws.com/dougtoppin-nextdesk/IMG_2503.JPG">
-
 The parts of the desk are all high quality and look good.
-
-<img src="https://s3.amazonaws.com/dougtoppin-nextdesk/IMG_2508.JPG">
 
 Usage Observations
 ------------------
@@ -58,8 +50,6 @@ The sock seems unusually long so I am not entirely sure that I am using it corre
 It may be primarily intended for situations where you have a power supply not mounted on the bottom of the desk so that it has to reach farther than the mounted power block.
 
 If you have a UPS or speakers/subwoofer you will have to get used to them being more visible and not hidden by a traditional desk configuration.
-
-<img src="https://s3.amazonaws.com/dougtoppin-nextdesk/IMG_3822.jpeg">
 
 Getting used to standing for long periods requires a little practice.
 I'm finding that I move around a little more often than I had expected.
